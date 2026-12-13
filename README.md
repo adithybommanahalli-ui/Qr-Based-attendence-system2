@@ -70,21 +70,21 @@ pip install -r requirements.txt
 
 ### Running
 
+Use the Flask entry point for registration, QR sessions and attendance. The separate [Express server](server.js) only serves the static files in [public](public/). Both use port 5000, so run one at a time.
+
 ```bash
 python main.py
 ```
 
 The app will be available at **http://localhost:5000**.
 
-On first run, the database tables are auto-created and seeded with a demo lecturer account.
+Use an isolated test database for the demo. The application creates its tables on startup and seeds a demo lecturer account. Keep personal records and face data out of Git.
 
 ---
 
-## 🔑 Demo Credentials
+## Demo accounts
 
-| Role | Email | Password | Section Code |
-|---|---|---|---|
-| Lecturer | `lecturer@demo.com` | `demo123` | `DEMO01` |
+Use the lecturer account created during local setup. Sign in as the lecturer to get a section code for a test student. Keep login details private.
 
 > Students must register with the section code and complete face registration during sign-up.
 
@@ -143,4 +143,8 @@ All responses follow the format:
 
 This project is provided for educational purposes.
 
-Aditya Basavaraj, CSE DEPARTMENT, GM UNIVERSITY, DAVANGERE
+CSE Department, GM University, Davangere
+
+## Author
+
+Aditya Basavaraj
