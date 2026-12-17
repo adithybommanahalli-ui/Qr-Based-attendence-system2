@@ -4,6 +4,12 @@ An AI-powered, production-style web application for marking student attendance u
 
 ---
 
+## Illustrated walkthrough
+
+[![See how a lecturer opens a session and a student checks in](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/Qr-Based-attendence-system2/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/Qr-Based-attendence-system2/main/docs/walkthrough.mp4)
+
 ## ✨ Features
 
 - 🔐 **JWT-based Authentication** (Lecturer & Student roles)
